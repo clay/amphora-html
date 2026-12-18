@@ -5,7 +5,7 @@ The HTML renderer for Clay components that use [Handlebars](http://handlebarsjs.
 ## Install
 `$ npm install --save amphora-html`
 
-Requires Node 26.12.1 or later. Templates are rendered with [clayhandlebars](https://github.com/clay/handlebars) 6, which comes with amphora-html: you don't need to install it or Handlebars yourself.
+Requires Node 26.15.1 or later. Templates are rendered with [clayhandlebars](https://github.com/clay/handlebars) 6, which comes with amphora-html: you don't need to install it or Handlebars yourself.
 
 ## The Why
 
